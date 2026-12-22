@@ -1,41 +1,43 @@
-# Hi, I'm Prasanth Pandiselvan
+# Hi, I’m Prasanth Pandiselvan
 
-**Senior Applied AI Engineer | Agentic AI, LLM Infrastructure & Evaluation**
+**Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Python Backend**
 
-I build Python services for AI agents and measure how model choices affect correctness, latency and cost. At maxQ, I owned architecture and deployment for four products in a four-person team. At Enphase, I led daily operations for 50 field engineers. My 9+ years span enterprise IT, renewable energy and AI startups.
+I build Python services for AI agents and test how they recover when tools fail or jobs are interrupted. My 9+ years span enterprise IT, renewable energy and AI startups.
 
-Available immediately. On-site or hybrid in Berlin, remote within Germany.
+Berlin, Germany · Available immediately for on-site, hybrid and remote work
 
-[Portfolio](https://prasanthp01.github.io/) · [Download CV](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/prasanth-pandiselvan/)
+[Portfolio](https://prasanthp01.github.io/) · [Download CV](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/prasanth-pandiselvan/)
 
-## Current projects
+## Engineering experience
 
-### [RouteBench | Local-First AI Coding, Inference Benchmarking & Intelligent Model Routing](https://prasanthp01.github.io/#routebench)
+- **maxQ** — I owned architecture and deployment for four products in a four-person team. I automated German documentation for 57 Jira rules using n8n and Claude on Amazon Bedrock. Only drafts scoring above 95/100 were published.
+- **TabakTempel · Volunteer** — I connected FastAPI and PostgreSQL to Shopware, cutting processing time for deliveries of 500+ items from 1.5 days to 20 minutes.
+- **Enphase** — I led daily operations for 50 field engineers. I built the Python bot for a Teams assistant and ran a pilot with 10 agents in a support organisation of 800+.
 
-Personal project · December 2026 to present
+## [RouteBench | Local-first coding agent and model routing](https://prasanthp01.github.io/#routebench)
 
-- **Implemented.** I built a local Qwen3.5 4B BF16 runtime on Apple MLX. A separate worker streams tokens over asynchronous gRPC. A restricted Python evaluator checks each solution, and SQLite stores results without duplicate writes. Earlier work covered paired quality tests, session-level bootstrap estimates and failover with demo adapters.
-- **Measured.** On an Apple M4 with 24 GB of memory, one duplicate-detection task took 8.02 s cold and 1.79 s warm from request to verification. Both solutions passed all six checks. The 77.7% drop in latency describes one pair of runs on the same task.
-- **In progress.** I’m extending model reuse beyond a single batch and building repeatable coding benchmarks. I tested a standalone Singleflight helper to share model loads. Integration with the worker is pending.
-- **Planned.** I plan to compare quantization options, add coding-agent repair loops and use measured quality, latency and cost to select models.
+Independent project · December 2026 to present
 
-### AegisFin
+- **Implemented** — An isolated Qwen3.5-4B BF16 worker on Apple MLX, asynchronous gRPC streaming, a restricted Python evaluator and SQLite storage that prevents duplicate records. I compared quality using paired tests and session-level bootstrap estimates, and tested failover with demo adapters.
+- **Measured** — For one coding task on an M4 Mac, request-to-verification time was **8.02 seconds cold and 1.79 seconds warm**. Both outputs passed the same six checks.
+- **In progress** — I’m building repeatable benchmarks to compare models on the same coding tasks.
+- **Planned** — Use benchmark results to choose a model for each coding task.
 
-Design stage. I’m designing an agent to gather evidence and draft case files for anti-money-laundering reviews. The review rules reserve decisions for compliance officers.
+## More independent projects
 
-## Public repositories
+| Project | What I built and tested |
+| --- | --- |
+| **Trippy** | Coordinated travel research with LangGraph and MCP. Used PostgreSQL checkpoints for recovery, traced retries in LangSmith and created 30 synthetic conversations covering 45 turns. |
+| **PI-Lens** | Matched 890 products using rules and limited Claude to phrasing replies. All 104 decision cases passed. A source check blocked eight unsupported replies. |
+| **Gappa Zappa** | Recorded 254 orders at one store in August and September 2026. Used IndexedDB for offline orders, unique request IDs to prevent duplicate sales and PostgreSQL row locks for stock updates. |
+| [**KnowledgeOps**](https://github.com/prasanthp01/knowledgeops) | Checked permissions before BM25 ranking. In a 30-case synthetic evaluation, Recall@3 reached 100% on 22 answerable queries and all nine abstention checks passed. |
 
-- [**KnowledgeOps**](https://github.com/prasanthp01/knowledgeops) · Filtered access before BM25 ranking. In a 30-case synthetic evaluation, KnowledgeOps achieved 100% Recall@3 on 22 queries with relevant passages and passed all nine abstention checks.
-- [**FlowOps**](https://github.com/prasanthp01/flowops) · Order escalation workflow with PostgreSQL and human approvals.
-- [**AgentOps**](https://github.com/prasanthp01/agentops) · Model router with budget controls.
-- [**Secret Finder**](https://github.com/prasanthp01/secret-finder) · Python CLI that detects secrets in Git repositories.
+[Projects](https://prasanthp01.github.io/#projects) · [Experience](https://prasanthp01.github.io/#experience) · [Skills and training](https://prasanthp01.github.io/#skills)
+
+## Other public repositories
+
+- [FlowOps](https://github.com/prasanthp01/flowops) · Approval workflows with PostgreSQL
+- [AgentOps](https://github.com/prasanthp01/agentops) · Model routing with budget controls
+- [Secret Finder](https://github.com/prasanthp01/secret-finder) · Python CLI for detecting secrets in Git repositories
 
 KnowledgeOps, FlowOps and AgentOps used synthetic data and mock providers with live model calls disabled. Their hosted demos have been retired.
-
-## Selected work
-
-- **57 Jira rules** documented in German with n8n, Claude Haiku and Confluence.
-- **1.5 days to 20 min** per delivery of 500+ items with a Shopware approval workflow.
-- **10 agents** piloted the Teams assistant I built for a support team of 800+.
-
-[More projects](https://prasanthp01.github.io/#projects) · [Experience](https://prasanthp01.github.io/#experience) · [Skills and training](https://prasanthp01.github.io/#skills)
