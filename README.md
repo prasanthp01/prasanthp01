@@ -6,7 +6,7 @@ I build AI assistants, Python services and automated workflows. My 9+ years in e
 
 Berlin, Germany · Available immediately · Open to relocation across Germany and remote work from Germany
 
-[Portfolio](https://prasanthp01.github.io/) · [LinkedIn](https://www.linkedin.com/in/prasanth-pandiselvan/)
+[Portfolio](https://prasanthp01.github.io/) · [Download CV](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Applied_AI_Engineer_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/prasanth-pandiselvan/)
 
 ## Selected independent projects
 
